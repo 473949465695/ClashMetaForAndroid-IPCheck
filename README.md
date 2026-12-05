@@ -1,3 +1,13 @@
+## ClashMetaForAndroid-IPCheck (Modified Edition)
+
+> **Notice (GPL-3.0 Compliance):**
+> - This repository is an **unofficial derivative modification** of [MetaCubeX/ClashMetaForAndroid](https://github.com/MetaCubeX/ClashMetaForAndroid) (originally forked from Kr328/ClashForAndroid).
+> - Licensed under the **GNU General Public License v3.0 (GPL-3.0)**, keeping the original [LICENSE](./LICENSE), [NOTICE](./NOTICE), and upstream copyright notices intact.
+> - **Modification Date:** `2026-12-05`
+> - **Summary of Modifications:** Added an independent **IP Purity Check** screen (`IpPurityActivity` / `IpPurityDesign` / `IpPurityChecker`) supporting built-in and custom IP purity APIs, automatic Clash VPN/local proxy routing, and launching/managing external IP testing websites. All other upstream features remain unchanged.
+
+---
+
 ## Clash Meta for Android
 
 A Graphical user interface of [Clash.Meta](https://github.com/MetaCubeX/Clash.Meta) for Android

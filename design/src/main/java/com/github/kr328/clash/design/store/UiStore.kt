@@ -78,6 +78,21 @@ class UiStore(context: Context) {
         defaultValue = false,
     )
 
+    var ipPuritySelectedApiId: String by store.string(
+        key = "ip_purity_selected_api_id",
+        defaultValue = "ippure",
+    )
+
+    var ipPurityCustomApis: String by store.string(
+        key = "ip_purity_custom_apis",
+        defaultValue = "",
+    )
+
+    var ipPurityCustomWebsites: String by store.string(
+        key = "ip_purity_custom_websites",
+        defaultValue = "",
+    )
+
     companion object {
         private const val PREFERENCE_NAME = "ui"
 

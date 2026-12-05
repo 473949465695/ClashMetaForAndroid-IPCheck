@@ -138,6 +138,11 @@
             android:exported="false"
             android:label="@string/providers" />
         <activity
+            android:name=".IpPurityActivity"
+            android:configChanges="uiMode"
+            android:exported="false"
+            android:label="@string/ip_purity" />
+        <activity
             android:name=".LogsActivity"
             android:configChanges="uiMode"
             android:exported="false"
